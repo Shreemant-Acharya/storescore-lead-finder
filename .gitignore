@@ -3,3 +3,5 @@ __pycache__/
 .env
 .env.*
 transcript/
+results.json
+product_jsonld_results.csv
